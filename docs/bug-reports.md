@@ -32,6 +32,10 @@ Feature: Customer lookup
 
 **Recording:** [video](media/bug-01-password-in-plain-text.mp4)
 
+https://github.com/user-attachments/assets/9edc608d-465d-465f-84d8-41f3380bd3f9
+
+
+
 ---
 
 ## BUG-02: Transfer Funds accepts a negative amount and moves the money in the opposite direction
@@ -68,3 +72,7 @@ Feature: Transfer Funds
 **Expected result:** The system should reject the transfer because the entered amount is negative and display the validation message: "Please enter a valid amount". The transfer should not be processed, no transaction record should be created, and the balances of the source account (A) and the destination account (B) should remain unchanged.
 
 **Recording:** [video](media/bug-02-negative-transfer.mp4)
+
+https://github.com/user-attachments/assets/77217fef-0021-485e-9481-4f827cac02fd
+
+
